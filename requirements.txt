@@ -1,0 +1,7 @@
+# The notebook (NN_Project_Colab.ipynb) needs nothing beyond a standard Colab runtime.
+# These pins are only for running the demo app outside Colab.
+torch>=2.0
+numpy>=1.24
+opencv-python-headless>=4.8
+matplotlib>=3.7
+gradio>=5.0

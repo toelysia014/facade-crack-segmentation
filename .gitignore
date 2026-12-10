@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+runs/
+_checkpoints/
+figs/
+app.log
+*.log
+demo_result.png
